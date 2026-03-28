@@ -27,7 +27,8 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-
+        //this is new code
+        //........
         EditText etName = findViewById(R.id.et_name);
         CheckBox cbTerms = findViewById(R.id.cb_terms);
         RadioGroup rgGender = findViewById(R.id.rg_gender);
